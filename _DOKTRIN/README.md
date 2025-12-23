@@ -16,5 +16,13 @@ Bu bölüm, robotik sistemlerin geliştirilmesi ve sahaya sürülmesi süreçler
 - **Watchdog Mimari:** Kritik otonomi düğümleri birbirini denetlemeli, bir düğüm çöktüğünde sistem "Safe State" moduna geçmelidir.
 - **Loglama:** LOG_INFO sadece kritik durumlar için, LOG_DEBUG ise geliştirme süreci için kullanılmalıdır.
 
+## 4. Mission Readiness Checklist (MRC)
+
+Geliştirilen her paket sahaya çıkmadan önce aşağıdaki kriterleri karşılamalıdır:
+- [ ] `colcon test` ile tüm testler %100 başarılı.
+- [ ] Parametreler `.yaml` dosyası üzerinden dışsallaştırılmış.
+- [ ] Node grafiği `rqt_graph` üzerinden doğrulanmış.
+- [ ] Tüm mesaj tiplerinde `standard_units` (MKS) kullanımı garantilenmiş.
+
 ---
 *Bu doktrin, profesyonel robotik operasyonlarının temelini oluşturur.*
