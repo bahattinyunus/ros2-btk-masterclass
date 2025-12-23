@@ -1,0 +1,39 @@
+# ROS2 Standard Gitignore
+# ----------------------
+
+# Build parts
+build/
+install/
+log/
+
+# Python
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# VS Code
+.vscode/
+.history/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# ROS2 local setup
+local_setup.bash
+local_setup.sh
+local_setup.zsh
+setup.bash
+setup.sh
+setup.zsh
+_setup_util.py
+
+# C++
+*.o
+*.obj
+*.so
+*.a
+*.lib
+*.dll
+*.exe
