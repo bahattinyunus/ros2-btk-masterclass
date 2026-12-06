@@ -137,3 +137,7 @@ Eğitim sürecindeki her türlü teknik aksaklık için **Discussions** sekmesin
 > **"Mükemmellik, eklenecek bir şey kalmadığında değil, çıkarılacak bir şey kalmadığında elde edilir."**
 > — *Bahattin Yunus Çetin*
 
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
