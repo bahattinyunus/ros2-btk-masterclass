@@ -102,7 +102,7 @@ source install/setup.bash
 
 ---
 
-## � Operasyonel Doktrin & Standartlar
+## • Operasyonel Doktrin & Standartlar
 
 Bu proje sadece kod değil, aynı zamanda bir **Robotik Mühendisliği Standartı** sunar.
 - [x] **Kod Kalitesi:** PEP8 ve Google C++ Style Guide.
